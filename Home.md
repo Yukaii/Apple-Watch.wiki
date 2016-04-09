@@ -1,1 +1,1 @@
-Welcome to the Apple-Watch wiki!
+[[更新日誌|更新日誌]]
